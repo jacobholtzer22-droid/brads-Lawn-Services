@@ -78,6 +78,10 @@ export const services: ServiceContent[] = [
       "lawnSummerLush",
       "lawnWalkEdged",
       "hedgePorchClean",
+      "lawnStripesBackyard",
+      "lawnDriveStripes",
+      "lawnStripesTruck",
+      "lawnWalkEvergreens",
     ],
     faqs: [
       {
@@ -391,6 +395,9 @@ export const services: ServiceContent[] = [
       "snowEntranceCleared",
       "snowLotSunny",
       "snowPlowSunrise",
+      "snowDriveDeep",
+      "snowEntranceSteps",
+      "snowWalkPredawn",
     ],
     faqs: [
       {

@@ -1,15 +1,32 @@
 export const images = {
+  /*
+   * 2026 rebrand — the Mower Man mark. Sources live in assets-raw/logos:
+   * mowerman-full.png is the artwork as supplied (mark over a two-line
+   * wordmark, near-square at 1.21:1), mowerman-mark.png is the character
+   * alone, and mowerman-horizontal.png is the two composed side by side.
+   *
+   * The header is a 44px-tall bar, and the supplied stacked lockup renders
+   * 53px wide there with the tagline about six pixels tall — unreadable. So
+   * logo.webp and logo-sm.webp carry the horizontal lockup, which reads
+   * cleanly at 252x44. The square slots below keep the stacked artwork.
+   */
   logo: {
     src: "/images/logo.webp",
-    alt: "Brad's Lawn Services logo",
-    w: 600,
-    h: 181,
+    alt: "Brad's Lawn Services — BradsLawnServices.com, Service with an Edge",
+    w: 900,
+    h: 157,
   },
   logoSm: {
     src: "/images/logo-sm.webp",
-    alt: "Brad's Lawn Services logo",
-    w: 200,
-    h: 60,
+    alt: "Brad's Lawn Services — BradsLawnServices.com, Service with an Edge",
+    w: 600,
+    h: 105,
+  },
+  logoStacked: {
+    src: "/images/logo-stacked.webp",
+    alt: "Brad's Lawn Services — BradsLawnServices.com, Service with an Edge",
+    w: 700,
+    h: 578,
   },
   logoPng: {
     src: "/images/logo-512.png",
@@ -1062,6 +1079,67 @@ export const images = {
     h: 1400,
   },
   /* ===== END AERATION PHOTOS (generated) ===== */
+
+  /*
+   * Late additions to the 2026 drop — hand-added, not generated. These nine
+   * files arrived after scripts/wire-new-photos.mjs had already run, so they
+   * live outside the generated blocks above and survive a re-run of it.
+   * Every alt text below was written after looking at the photo.
+   */
+  snowLotPlowedCars: {
+    src: "/images/snow-lot-plowed-cars.webp",
+    alt: "Commercial lot plowed down to the pavement with snow pushed off the parking rows and customer cars still parked",
+    w: 1050,
+    h: 1400,
+  },
+  snowEntranceNight: {
+    src: "/images/snow-entrance-night.webp",
+    alt: "Commercial entrance and drive cleared and treated after an overnight snowfall",
+    w: 1050,
+    h: 1400,
+  },
+  snowWalkPredawn: {
+    src: "/images/snow-walk-predawn.webp",
+    alt: "Sidewalk and service drive scraped clear before dawn so the property opens on time",
+    w: 1050,
+    h: 1400,
+  },
+  snowEntranceSteps: {
+    src: "/images/snow-entrance-steps.webp",
+    alt: "Entry steps and landing at a commercial building cleared and salted before opening",
+    w: 1050,
+    h: 1400,
+  },
+  snowDriveDeep: {
+    src: "/images/snow-drive-deep.webp",
+    alt: "Residential driveway plowed open through deep snow with banks pushed back on both sides",
+    w: 1400,
+    h: 788,
+  },
+  lawnStripesBackyard: {
+    src: "/images/lawn-stripes-backyard.webp",
+    alt: "Back yard mowed into clean stripes running out to the tree line",
+    w: 1400,
+    h: 1050,
+  },
+  lawnDriveStripes: {
+    src: "/images/lawn-drive-stripes.webp",
+    alt: "Striped lawn running the length of a tree-lined driveway after mowing",
+    w: 1400,
+    h: 1050,
+  },
+  lawnStripesTruck: {
+    src: "/images/lawn-stripes-truck.webp",
+    alt: "Freshly striped front lawn with the Brad's Lawn Services truck and enclosed trailer at the curb",
+    w: 1400,
+    h: 1050,
+  },
+  lawnWalkEvergreens: {
+    src: "/images/lawn-walk-evergreens.webp",
+    alt: "Trimmed front lawn and a clear walkway running up between evergreens to the house",
+    w: 1050,
+    h: 1400,
+  },
 } as const;
 
 /** Uniform shape for every slot above — all carry intrinsic dimensions. */

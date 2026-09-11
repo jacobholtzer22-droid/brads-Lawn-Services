@@ -1,5 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import { siteConfig } from "@/lib/site.config";
+import { images } from "../../content/images";
 import { PhoneIcon, MailIcon, ClockIcon, MapPinIcon } from "@/components/Icons";
 
 const companyLinks = [
@@ -17,6 +19,27 @@ export function Footer() {
   return (
     <footer className="bg-brand-950 text-brand-200">
       <div className="section py-16">
+        {/*
+          Brand block. The footer has the vertical room the header does not, so
+          this uses the stacked lockup with the wordmark and tagline rather than
+          the header's side-by-side version.
+
+          brightness-0 invert knocks the black artwork out to white, the same
+          trick Header.tsx uses over the dark hero — bg-brand-950 is far too
+          dark to show the mark as drawn.
+        */}
+        <div className="mb-12 flex justify-center border-b border-white/15 pb-10 sm:justify-start">
+          <Link href="/" aria-label={`${siteConfig.name} home`} className="inline-block">
+            <Image
+              src={images.logoStacked.src}
+              alt={siteConfig.name}
+              width={images.logoStacked.w}
+              height={images.logoStacked.h}
+              className="h-32 w-auto brightness-0 invert sm:h-40"
+            />
+          </Link>
+        </div>
+
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <h2 className="eyebrow text-accent-500">

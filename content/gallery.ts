@@ -2,8 +2,13 @@
  * Gallery items. Each entry references an image slot in content/images.ts.
  * Alt text lives on the slot, not here.
  *
- * GENERATED for the 2026 photo drop by scripts/wire-new-photos.mjs, with
- * the original 2026-08 photo set kept at the end.
+ * Originally generated for the 2026 photo drop by scripts/wire-new-photos.mjs,
+ * with the original 2026-08 photo set kept at the end.
+ *
+ * ⚠️ HAND-EDITED SINCE — DO NOT RE-RUN scripts/wire-new-photos.mjs. It rewrites
+ * this whole file from its manifest, which would restore the eight photos Brad
+ * asked to have pulled, put the empty "Brush Hogging" filter back, and drop the
+ * nine late additions below. Edit this file directly instead.
  *
  * To add a photo: convert it, add a slot to content/images.ts, then add a
  * line here with its category.
@@ -15,7 +20,6 @@ export const galleryCategories = [
   "Snow",
   "Hedges & Overgrowth",
   "Storm Cleanup",
-  "Brush Hogging",
   "Aeration",
   "Equipment",
 ] as const;
@@ -39,6 +43,11 @@ export const galleryItems: GalleryItem[] = [
   { slot: "snowPlowSidewalk", category: "Snow" },
   { slot: "snowPlowTrucks", category: "Snow" },
   { slot: "snowLotEvening", category: "Snow" },
+  { slot: "snowLotPlowedCars", category: "Snow" },
+  { slot: "snowDriveDeep", category: "Snow" },
+  { slot: "snowEntranceSteps", category: "Snow" },
+  { slot: "snowWalkPredawn", category: "Snow" },
+  { slot: "snowEntranceNight", category: "Snow" },
   { slot: "snowPlowSunrise", category: "Snow" },
   { slot: "snowLotSunny", category: "Snow" },
   { slot: "snowEntranceCleared", category: "Snow" },
@@ -93,6 +102,10 @@ export const galleryItems: GalleryItem[] = [
   { slot: "lawnSummerLush", category: "Lawn Care" },
   { slot: "lawnWideManicured", category: "Lawn Care" },
   { slot: "lawnWideSummer", category: "Lawn Care" },
+  { slot: "lawnStripesBackyard", category: "Lawn Care" },
+  { slot: "lawnDriveStripes", category: "Lawn Care" },
+  { slot: "lawnStripesTruck", category: "Lawn Care" },
+  { slot: "lawnWalkEvergreens", category: "Lawn Care" },
   { slot: "hedgeBeforeWalk", category: "Hedges & Overgrowth" },
   { slot: "hedgeAfterWalk", category: "Hedges & Overgrowth", before: "hedgeBeforeWalk" },
   { slot: "hedgeBeforeGate", category: "Hedges & Overgrowth" },
@@ -141,16 +154,11 @@ export const galleryItems: GalleryItem[] = [
   { slot: "aerLawnStrip", category: "Aeration" },
   { slot: "aerControlsBranded", category: "Aeration" },
   { slot: "aerMachineLawn", category: "Aeration" },
-  { slot: "aerMachineProfile", category: "Aeration" },
-  { slot: "aerMachineClean", category: "Aeration" },
-  { slot: "aerMachineFront", category: "Aeration" },
   { slot: "aerDrumGrass", category: "Aeration" },
   { slot: "aerDrumTines", category: "Aeration" },
   { slot: "aerTinesWorking", category: "Aeration" },
   { slot: "aerDrumRaised", category: "Aeration" },
   { slot: "aerHopperSeed", category: "Aeration" },
-  { slot: "aerSeederLoaded", category: "Aeration" },
-  { slot: "aerSeederBox", category: "Aeration" },
   { slot: "aerCrewBrandedShirt", category: "Aeration" },
   { slot: "aerCrewMachine", category: "Aeration" },
   { slot: "aerCrewSpringLawn", category: "Aeration" },
@@ -182,10 +190,7 @@ export const galleryItems: GalleryItem[] = [
   /* ---- original 2026-08 set ---- */
   { slot: "heroLawn", category: "Lawn Care" },
   { slot: "equipmentLineup", category: "Equipment" },
-  { slot: "brushTractor", category: "Brush Hogging" },
-  { slot: "brushHogging1", category: "Brush Hogging" },
   { slot: "brushHogging2", category: "Equipment" },
-  { slot: "stumpGrinder", category: "Brush Hogging" },
   { slot: "aerationPlugs", category: "Aeration" },
   { slot: "aeratorMachine", category: "Aeration" },
   { slot: "aeratorDetail", category: "Aeration" },

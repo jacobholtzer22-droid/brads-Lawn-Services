@@ -59,16 +59,22 @@ export function Header() {
           onClick={close}
         >
           {/*
-            One logo file, two appearances. Over the dark hero the green
-            wordmark is knocked out to white with a CSS filter rather than a
-            second asset — the redesign brief freezes the image set, so no new
-            files. brightness(0) crushes it to black, invert(1) flips it white.
+            One logo file, two appearances. Over the dark hero the mark is
+            knocked out to white with a CSS filter rather than a second asset.
+            brightness(0) crushes it to black, invert(1) flips it white — which
+            still works for the 2026 black Mower Man art, not just the green
+            wordmark it was written for.
+
+            width/height are the file's real intrinsic size (600x105). They set
+            the aspect Next reserves before the image loads; the rendered size
+            comes from the h-9/h-11 classes below. Keep them in sync with the
+            logoSm slot in content/images.ts or the header shifts on load.
           */}
           <Image
             src={images.logoSm.src}
             alt={siteConfig.name}
-            width={200}
-            height={60}
+            width={images.logoSm.w}
+            height={images.logoSm.h}
             className={`h-9 w-auto transition-[filter] duration-200 sm:h-11 ${
               solid ? "" : "brightness-0 invert"
             }`}
