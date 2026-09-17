@@ -424,9 +424,9 @@ export default function HomePage() {
 
       {/* ================= BEFORE / AFTER ================= */}
       <BeforeAfter
-        limit={3}
+        limit={4}
         heading="See the difference for yourself"
-        intro="Same property, same day. Three real jobs from around Battle Creek — the rest are in the gallery."
+        intro="The same property before we started and after we finished. Four real jobs from around Battle Creek — the rest are in the gallery."
       />
 
       {/* ================= SERVICE AREA ================= */}

@@ -402,7 +402,7 @@ export const images = {
   },
   leafCurbBefore: {
     src: "/images/leaf-curb-before.webp",
-    alt: "Deep leaf row banked along a residential curb waiting for pickup",
+    alt: "Leaf-strewn road shoulder along a wooded street",
     w: 1050,
     h: 1400,
   },
@@ -426,7 +426,7 @@ export const images = {
   },
   leafCurbAfter: {
     src: "/images/leaf-curb-after.webp",
-    alt: "Curb strip cleared back to bare grass after leaf pickup",
+    alt: "Brad's leaf vacuum trailer parked beside a green curb strip",
     w: 1050,
     h: 1400,
   },
@@ -600,13 +600,13 @@ export const images = {
   },
   hedgeBeforeRow: {
     src: "/images/hedge-before-row.webp",
-    alt: "Long shrub row grown wild and out of shape before trimming",
+    alt: "Overgrown round shrub on an open lawn before trimming",
     w: 1400,
     h: 1050,
   },
   hedgeAfterRow: {
     src: "/images/hedge-after-row.webp",
-    alt: "The same shrub row cut back to a clean flat line",
+    alt: "Long hedge row trimmed to a clean flat line",
     w: 1050,
     h: 1400,
   },
@@ -642,13 +642,13 @@ export const images = {
   },
   brushBeforeMass: {
     src: "/images/brush-before-mass.webp",
-    alt: "Dense overgrown shrub mass taking over a side yard before clearing",
+    alt: "Dense overgrown shrub clump on a front lawn before clearing",
     w: 1400,
     h: 1050,
   },
   brushAfterMass: {
     src: "/images/brush-after-mass.webp",
-    alt: "The same side yard with the shrubs cut back and shaped",
+    alt: "Low evergreen shrubs trimmed and shaped in front of a white house",
     w: 1050,
     h: 1400,
   },
