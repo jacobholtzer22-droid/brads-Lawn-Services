@@ -116,9 +116,9 @@ export const siteConfig = {
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL || "https://www.bradslawnservices.com",
   tracking: {
-    awConversionId: process.env.NEXT_PUBLIC_AW_CONVERSION_ID || "",
-    awFormLabel: process.env.NEXT_PUBLIC_AW_FORM_LABEL || "",
-    awCallLabel: process.env.NEXT_PUBLIC_AW_CALL_LABEL || "",
+    awConversionId: process.env.NEXT_PUBLIC_AW_CONVERSION_ID || "AW-18076379626",
+    awFormLabel: process.env.NEXT_PUBLIC_AW_FORM_LABEL || "pygDCKz2290cEOrTvqtD",
+    awCallLabel: process.env.NEXT_PUBLIC_AW_CALL_LABEL || "dE__CL72290cEOrTvqtD",
   },
   googleSiteVerification:
     process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "",
